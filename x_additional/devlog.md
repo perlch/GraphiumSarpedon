@@ -70,3 +70,5 @@
   the 2 days of the first graphium build, already got a lot of ideas and comments from other guys
 * the 18th of september
   graphium agamemnon now in development, taking ideas, making notes
+* the 25th of september
+  weekend is coming, have a bunch of updates and big probability for graphium 2.0.0 "Agamemnon"
