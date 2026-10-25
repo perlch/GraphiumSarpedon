@@ -76,3 +76,5 @@
   graphium server on termux<img width="1080" height="1345" alt="IMG_20260926_201108" src="https://github.com/user-attachments/assets/e1bc4c83-ef37-4553-895e-54d7f17da38c" />
 * the 30th of september
   stuck with qrcode and pdf shit, it goes way harded than i thought 
+* the 25th of october
+  omg i have github
