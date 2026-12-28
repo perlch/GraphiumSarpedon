@@ -78,3 +78,5 @@
   stuck with qrcode and pdf shit, it goes way harded than i thought 
 * the 25th of october
   omg i have github
+* the 28th of december
+  update in 3 days? will see
