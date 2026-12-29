@@ -2302,7 +2302,7 @@
             if ($('mem-warning')) return;
             const box = document.createElement('div');
             box.id = 'mem-warning';
-            box.innerHTML = `<span>⚠ Память почти заполнена, вкладка может вылететь. Черновик сохраняется, лучше также скачать SVG.</span>
+            box.innerHTML = `<span>⚠ Memory is almost full, the tab may crash. The draft is saved, it's best to download the SVG as well.</span>
                 <button class="btn primary-btn" id="mem-save">download SVG</button>
                 <button class="btn" id="mem-close">ok</button>`;
             document.body.appendChild(box);
